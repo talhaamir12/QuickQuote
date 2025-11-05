@@ -1,0 +1,9 @@
+[
+    { "sku": "LMB-2X4-8", "name": "Lumber SPF 2x4x8'", "unit": "ea", "category": "lumber", "price": 5.79 },
+    { "sku": "DRY-12MM", "name": "Drywall 1/2\" 4x8", "unit": "sheet", "category": "drywall", "price": 14.50 },
+    { "sku": "CEM-PORTL-40KG", "name": "Portland Cement 40kg", "unit": "bag", "category": "cement", "price": 9.99 },
+    { "sku": "INS-R12-97", "name": "Fiberglass Insulation R12", "unit": "roll", "category": "insulation", "price": 32.00 },
+    { "sku": "SCW-3IN", "name": "Screws 3\" (1,000 ct)", "unit": "box", "category": "fasteners", "price": 24.99 }
+]
+  
+

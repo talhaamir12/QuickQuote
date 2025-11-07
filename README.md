@@ -1,7 +1,7 @@
 # 🧾 QuickQuote — Full-Stack Quoting Tool
 
 **QuickQuote** is a minimal full-stack app to generate, save, and export material quotes.  
-Frontend: **React + Vite**. Backend: **Express + SQLite** with adapters ready for **Algolia** (search) and **PandaDoc** (documents).
+Frontend: **React + Vite**. Backend: **Express + SQLite** with adapters ready for **Algolia** and **PandaDoc**.
 
 ---
 
